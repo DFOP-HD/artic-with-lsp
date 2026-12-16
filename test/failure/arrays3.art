@@ -1,0 +1,10 @@
+static two = 2;
+static sum = 2 + 2;
+static neg = -1;
+static alias = two;
+fn sized(a: [i32 * sum], b: [i32 * neg], c: [i32 * alias]) -> i32 { a(0) + b(0) + c(0) }
+fn repeated() -> i32 {
+    let a = [0; sum];
+    let b: [i32 * 2] = [0; alias];
+    a(0) + b(0)
+}

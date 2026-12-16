@@ -1,0 +1,8 @@
+static half = 1.5;
+static yes = true;
+fn sized(a: [i32 * half], b: [i32 * yes]) -> i32 { a(0) + b(0) }
+fn repeated() -> i32 {
+    let a = [0; half];
+    let b = [0; yes];
+    a(0) + b(0)
+}
